@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Practica202_Asensio_Sánchez_Alex</string>
+    <string name="hintTexto">Escribe aqui</string>
+    <string name="textoBoton">Pulsa aqui</string>
 </resources>
